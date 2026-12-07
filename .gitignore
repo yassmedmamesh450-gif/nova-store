@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+nova.db
+nova.db-shm
+nova.db-wal
+.env
