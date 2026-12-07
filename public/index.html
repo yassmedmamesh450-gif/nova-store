@@ -118,4 +118,5 @@ function adm(e){e.preventDefault();if($('#ap1').value=='nova2026'){AD=true;route
 function newP(){const n=$('#nn').value.trim(),p=+$('#np').value;if(!n||!p)return toast('Add a name and price');DB.products.push({id:Math.max(...DB.products.map(x=>x.id))+1,name:n,fam:$('#nf').value,price:p,old:0,r:4.5,img:['NOVA_01_Blue_Sapphire'],c:[$('#nc').value,'New Arrivals'],d:'New NOVA fragrance.',notes:'To be added',stock:20});save();route()}
 function route(){const h=location.hash.slice(1)||'home',m=h.match(/^p(\d+)$/);const v=m?V.product(+m[1]):(V[h]||V.home)();$('#app').innerHTML=v;if(h=='shop')grid();upd()}
 addEventListener('hashchange',()=>{SZ=100;QT=1;route();scrollTo(0,0)});route();
-</script><script src="api.js"></script></body></html>
+
+</script></body></html>
